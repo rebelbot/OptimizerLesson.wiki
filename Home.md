@@ -18,3 +18,4 @@ Please see this [blog post](http://www.rebelbot.com/blog/?p=236) for more:
 
 # Slides
 TDB
+[Slide share](http://www.slideshare.net/rebelbot)
