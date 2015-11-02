@@ -9,6 +9,7 @@ Please see this [blog post](http://www.rebelbot.com/blog/?p=236) for more:
 # Required Tools
 
 * This repo or the [project on my HackADay profile](https://hackaday.io/project/8037-squeezing-blood-from-a-stone") 
+* Windows-enabled development machine (laptop or other). Unfortunately, this is the legacy of firmware development.
 * [Keil MDK-Lite  v5.16a for ARM Cortex free version](https://www.keil.com/demo/eval/arm.htm) (limited to 32kB)
 * [IDA demo](https://www.hex-rays.com/products/ida/support/download_demo.shtml) from Hex-rays
 * STM32L476 Discovery Board (Provided by workshop or [here](http://www.st.com/web/en/catalog/tools/PF261635))
